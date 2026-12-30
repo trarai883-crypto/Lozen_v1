@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "lozen_v1",
+  "version": "${version}",
+  "name": "Lozen_V1",
+  "description": "Client-side PvP HUD and lightweight client menu.",
+  "authors": ["Lozen"],
+  "environment": "client",
+  "entrypoints": { "client": ["net.lozen.client.LozenClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
