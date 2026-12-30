@@ -17,10 +17,16 @@ public class LozenClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        openMenu = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-                "key.lozen_v1.menu", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_M,
-                "category.lozen_v1"
-        ));
+        
+openMenu = KeyBindingHelper.registerKeyBinding(
+    new KeyBinding(
+        "key.lozen_v1.menu",
+        InputUtil.Type.KEYSYM,
+        GLFW.GLFW_KEY_M,
+        KeyBinding.Category.MISC
+    )
+);
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenu.wasPressed()) {
                 if (client.currentScreen == null) client.setScreen(new LozenMenuScreen());
